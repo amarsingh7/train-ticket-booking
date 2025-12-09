@@ -1,0 +1,14 @@
+{
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Spring Boot-OnlineTrainTicketBookingApplication<online-train-ticket-booking>",
+            "request": "launch",
+            "cwd": "${workspaceFolder}",
+            "mainClass": "com.irctc.onlinetrainticketbooking.OnlineTrainTicketBookingApplication",
+            "projectName": "online-train-ticket-booking",
+            "args": "",
+            "envFile": "${workspaceFolder}/.env"
+        }
+    ]
+}
